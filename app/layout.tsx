@@ -1,3 +1,5 @@
+import { Suspense } from "react";
+import AhiruAnalytics from "./AhiruAnalytics";
 import type { Metadata } from "next";
 import "./globals.css";
 import Link from "next/link";
@@ -39,6 +41,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <p>© 2026 佐賀農業マッチング. All rights reserved.</p>
           </div>
         </footer>
+        <Suspense fallback={null}><AhiruAnalytics /></Suspense>
       </body>
     </html>
   );
